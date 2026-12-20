@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Newsroom — Front Page</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .editions-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+        .edition-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.12em;
+            text-transform: uppercase;
+            color: #888;
+            margin-bottom: 0.5rem;
+        }
+        @media (max-width: 768px) {
+            .editions-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <p class="publication-label">AI-Generated Press</p>
+            <h1 class="publication-name">The Newsroom</h1>
+            <p class="publication-tagline">Powered by prompts. Written by you.</p>
+        </div>
+    </header>
+
+    <div class="editions-grid">
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Breaking News</span>
+                <span class="article-date" id="article-date-serious"></span>
+            </div>
+            <p class="edition-label">Serious Edition</p>
+            <div class="article-body">
+                            <p>Grandma's Ghost Bites: Margaret Doyle Wins Leeds Pac‑Man Tournament</p>
+            <br>
+            <p>In a neon‑lit showdown that would make even the original Pac‑Man blush, a 68‑year‑old former bus driver claimed the crown at Leeds's annual arcade tournament. Margaret Doyle, who had never played a game before, outscored 31 competitors—most of them teenagers—by a landslide, earning a golden joystick and a standing ovation from the crowd.</p>
+            <br>
+            <p>The community arcade, a staple of Leeds's retro gaming scene, buzzed with anticipation on Saturday night. The annual Pac‑Man tournament had drawn a diverse crowd, from nostalgic seniors to school‑age gamers, all eager to see who could survive the maze.</p>
+            <br>
+            <p>Margaret Doyle stepped onto the cabinet on a dare from her grandson, who insisted that the old bus driver prove she wasn't just a relic of the past. With a mix of instinct and sheer determination, she navigated the maze, racking up a staggering 1,150,000 points and knocking out every opponent in the bracket.</p>
+            <br>
+            <p>When the final score flashed on the scoreboard, a hush fell over the arcade before a roar of applause erupted. About eighty people rose in a standing ovation, and organizer Tom Reeves presented the golden joystick, a gleaming symbol of triumph.</p>
+            <br>
+            <p>"It was a moment of pure joy," Tom Reeves said, "seeing someone who has never played before become the champion of our community."</p>
+            </div>
+        </article>
+
+        <article class="article-card">
+            <div class="article-meta">
+                <span class="article-section">Satirical Section</span>
+                <span class="article-date" id="article-date-satirical"></span>
+            </div>
+            <p class="edition-label">Satirical Edition</p>
+            <div class="article-body">
+                            <p>Pac-Man's New Grandmother: A Bus Driver's Arcade Triumph</p>
+            <br>
+            <p>The annual Pac‑Man tournament at the Leeds community arcade was, in the most literal sense, a game of chase. Margaret Doyle, who spent her life driving buses, decided to play on a dare from her grandson and ended up chasing the same ghosts she had chased for years on the road.</p>
+            <br>
+            <p>On Saturday, the arcade's dim lights flickered in rhythm with the nostalgic soundtrack that had been running for decades. Doyle, a 68‑year‑old with a face that had seen more traffic lights than a highway, faced 31 opponents, most of whom were teenagers who probably thought the game was a rite of passage rather than a battlefield.</p>
+            <br>
+            <p>She outpaced the younger generation, racking up 1,150,000 points – a number that would make even the most seasoned arcade veterans pause to wonder whether the score was a glitch or a miracle. The crowd, numbering about 80, gave her a standing ovation that was as theatrical as a bus stop announcement.</p>
+            <br>
+            <p>Organizer Tom Reeves handed Doyle a trophy that was, according to him, a “golden joystick.” He described it as a fitting symbol of her “unparalleled skill” and said that it would “be passed down through the generations, just like the bus routes she once drove.”</p>
+            <br>
+            <p>“Apparently, the only thing that stops a bus driver from becoming a Pac‑Man legend is a bit of courage and a dare from a grandson,” Doyle said, smirking as she accepted the gleaming joystick.</p>
+            </div>
+        </article>
+
+    </div>
+
+    <footer class="site-footer">
+        <p>Agentic 0x0 &mdash; Hello, World! &mdash; Discovery Piscine AI</p>
+    </footer>
+
+    <script>
+        const opts = { weekday: "long", year: "numeric", month: "long", day: "numeric" };
+        const dateStr = new Date().toLocaleDateString("en-GB", opts);
+        document.getElementById("article-date-serious").textContent   = dateStr;
+        document.getElementById("article-date-satirical").textContent = dateStr;
+    </script>
+
+</body>
+</html>
