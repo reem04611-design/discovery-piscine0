@@ -1,4 +1,4 @@
 # SKILLS.md - HR Recruiter
 
 ## Chosen Approach
-The system prompt fixes the role, length and tone once, before any candidate is sent. The user message then carries only the data. This keeps output much more consistent across many profiles.
+The system prompt fixed the role, length limit and ban on extra commentary once, so the user message only carries the candidate data. This makes summaries more consistent across many profiles, although an exact field template is still needed to give every output the same structure.
