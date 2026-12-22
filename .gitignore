@@ -3,3 +3,6 @@ __pycache__/
 
 .env
 index.html
+
+.env
+__pycache__/
