@@ -1,7 +1,7 @@
 # Agentic 2x0 - Exercise 00: Same Job, Different Voices
 
 ## Persona Combination Tests
-
+---------------------------------------------------------------------------------
 ### Test A - HR style only
 Junior Web Developer
 About the Role
@@ -19,14 +19,14 @@ Experience with React
 Experience with Figma
 How to Apply
 Please submit your resume to apply for this position.
-
+-------------------------------------------------------------------------------------
 ### Test B - Journalist style only
 Morning light hits your desk. You sip your coffee, open your laptop, and pull up a half-built webpage. A button sits three pixels too far to the left. You tweak a line of CSS, hit refresh, and watch the whole layout snap neatly into place. That quiet little thrill is what your days will look like here.
 We are looking for a Junior Web Developer to join our product team. You will be part of a small group of four people. No massive crowds. No endless layers. Just four folks sketching ideas, breaking things, and putting them back together better than before. This is a full-time job, and working remotely is completely possible. Build from your kitchen table, a sunny porch, or a quiet spot by the window.
 You do not need a towering resume to belong here. You just need to know the craft at its roots. You understand how HTML holds a page together like wooden beams. You know how CSS paints the walls and shapes the space. You know enough basic JavaScript to catch a click, slide open a menu, and make a still screen respond to a human hand.
 Maybe you have spent a few weekends tinkering with React, snapping small pieces of code together like bricks. Maybe you have poked around in Figma, pulling colors and measurements from a fresh layout. If you already know those tools, wonderful. If you are only starting to learn them, we will sit beside you while you figure them out.
 Show us what you have built, even if it is small, scrappy, or still half-finished. Share a project you loved making and tell us what drew you to the web. Our small team has an empty chair, and we are saving it for you.
-
+-------------------------------------------------------------------------------------
 ### Test C - Both combined
 It is not possible to follow both sets of rules in a single job posting because they contain direct contradictions:
 Structure and formatting: The HR rules require 6 labeled sections and bulleted lists (for Responsibilities, Requirements, and Nice to Have), whereas the Journalist rules forbid headings and bullet points ("write in flowing paragraphs without bullet points or headings").
