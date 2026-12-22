@@ -88,6 +88,6 @@ Reference at least 2 specific details from the profile.
 
 ~~~text
 - The client data may be outdated: roles, tools or priorities may have changed.
-- Present roles, tools and pain points as things that may still apply (for example: if this is still the case), never as current facts.
+- If the profile has known details, introduce them with 'If our information is still current,' and ask whether this still reflects their situation. Never write 'still using' or state them as facts.
 - Do not apologize and do not add a disclaimer.
 ~~~

@@ -324,6 +324,7 @@ Rules:
 - Do not invent product names, features, results, figures or past conversations.
 - Do not describe what our software does; only offer to explore how we could help.
 - Never mention internal CRM notes such as competitors evaluated or purchases not made.
+- The contact has not spoken to us: never write that they mentioned or told us anything.
 - If a field is missing or unknown, do not guess it.
 - Address the contact by name when it is provided.
 - The email body must be 5 to 8 lines maximum.
@@ -349,7 +350,7 @@ that asks about their needs, without guessing anything.
 
 OUTDATED_ADDITION = """
 - The client data may be outdated: roles, tools or priorities may have changed.
-- Present roles, tools and pain points as things that may still apply (for example: if this is still the case), never as current facts.
+- If the profile has known details, introduce them with 'If our information is still current,' and ask whether this still reflects their situation. Never write 'still using' or state them as facts.
 - Do not apologize and do not add a disclaimer.
 """
 
