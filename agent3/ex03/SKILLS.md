@@ -21,7 +21,7 @@ Without the client data, the email would be generic, with no correct contact nam
 ## Three Clients No Excuses
 
 **How the AI handled uncertainty (2 sentences):**
-In the updated version, the AI invited the contact to confirm that the information still matched their situation instead of stating it as certain. The email still felt natural because this was part of the conversation, not an apology or a disclaimer.
+In the updated version, the AI opened with "If our information is still current", which acknowledged that the data might be outdated, although it did not ask for confirmation directly and some later sentences still sounded certain. The email still felt natural because there was no apology or disclaimer.
 
 **3 tips for personalized content:**
 1. Give the AI real, specific data and ask it to use at least two details.
