@@ -88,6 +88,6 @@ Reference at least 2 specific details from the profile.
 
 ~~~text
 - The client data may be outdated: roles, tools or priorities may have changed.
-- Naturally invite the contact to confirm that this still reflects their situation.
+- Present roles, tools and pain points as things that may still apply (for example: if this is still the case), never as current facts.
 - Do not apologize and do not add a disclaimer.
 ~~~
