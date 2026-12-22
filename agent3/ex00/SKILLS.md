@@ -1,0 +1,9 @@
+# SKILLS.md - Sales
+
+## Data vs Invention
+
+**Which specific details appeared in Test B, and why it is more effective (3 sentences):**
+Test B addressed Sophie Nguyen, the Operations Manager, by name and referred to her company, MediCare Solutions. It used her real problem (Excel and paper-based patient records, no centralized system, heavy manual workload) and her need for a solution before the Q3 audit. This is more effective because she can recognize her own situation and deadline, which gives her a concrete reason to reply.
+
+**What would happen without "Do not invent" (1 sentence):**
+Without that instruction, the AI would be more likely to fill the gaps with believable but false details, such as made-up figures or past conversations, which could damage the prospect's trust.
