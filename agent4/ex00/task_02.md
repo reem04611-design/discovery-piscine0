@@ -1,35 +1,44 @@
-# Study Notes Summarizer
+# Quick Quiz Maker
 
 ## Task Name
-Study Notes Summarizer
+Quick Quiz Maker
 
 ## Context
-During my studies I read long articles and documentation pages before exercises and evaluations. I summarize them so I can review the key ideas quickly.
+After a lesson, I write a short quiz to check what my students understood. I need correct, level-appropriate questions with an answer key, and writing good wrong options is slow.
 
 ## Input
-A block of text pasted by the user (an article, a lesson or a documentation page).
+- Grade level
+- A short list of the key points taught in the lesson
 
 ## Expected Output
-Plain English in three parts: "Main idea" (one sentence), "Key points" (3 to 5 bullets) and "Check yourself" (2 questions). Simple tone for a beginner, 150 words maximum.
+Exactly 5 multiple-choice questions, each with options A, B, C and D, followed by an answer key. Simple and neutral tone, maximum 250 words.
 
 ## Constraints
-- Use only information found in the input text.
-- Explain any technical term in simple words, based on the text.
-- If the input is too short to summarize, say so instead of adding content.
-- No greetings and no introduction.
+- Ask only about the key points given in the input.
+- Each question has exactly one correct answer.
+- Do not use "All of the above" or "None of the above".
+- Do not repeat the same idea in two questions.
+- Always answer in the same language as the input.
+- Put the answer key at the end, never next to the questions.
 
 ## Example
 **Input:**
-Git is a version control system. It records changes to files over time. A commit is a saved snapshot of the project. Pushing sends local commits to a remote server such as GitHub.
+Grade 7. Key points: a strong password is long; it mixes letters, numbers and symbols; it avoids personal details; each account needs its own password; never share it with friends.
 
 **Ideal output:**
-Main idea: Git tracks the history of a project and lets you share it.
+1. Which password is the longest and hardest to guess?
+A) cat12  B) 123456  C) River!Lamp9Cloud  D) abcd
 
-Key points:
-- Git is a version control system, a tool that records file changes over time.
-- A commit is a saved snapshot of the project.
-- Pushing sends your commits to a remote server such as GitHub.
+2. Which mix is best?
+A) Letters only  B) Letters, numbers and symbols  C) Numbers only  D) One symbol
 
-Check yourself:
-1. What is a commit?
-2. What does pushing do?
+3. What should a password avoid?
+A) Symbols  B) Capital letters  C) Your birth date  D) Extra length
+
+4. How should you protect several accounts?
+A) One password for all  B) A different password for each  C) Your name for each  D) No password
+
+5. A friend asks for your password. What do you do?
+A) Send it  B) Write it on the board  C) Keep it private  D) Post it online
+
+Answer key: 1-C, 2-B, 3-C, 4-B, 5-C
